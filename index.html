@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DGM Automotive | Foam Car Wash &amp; Detailing – Guduvancheri, Chennai</title>
+<meta name="description" content="Premium foam car wash, bike wash, ceramic coating, rubbing &amp; polishing, headlight restoration and interior foam cleaning in Guduvancheri, Chennai.">
+<link rel="icon" type="image/jpeg" href="LOGO.jpeg">
+<script>
+  (function () {
+    var t = localStorage.getItem("dgm-theme") || "dark";
+    if (t === "dark") document.documentElement.classList.add("dark");
+  })();
+</script>
+
+<style>
+  :root {
+    --primary: #0a1628;
+    --accent: #00a8e8;
+    --gold: #ffd700;
+    --red: #e63946;
+    --light: #f8f9fa;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.6; color: #222; background: #eef3f9; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header {
+    background: var(--primary);
+    color: white;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+  .logo { font-size: 1.8rem; font-weight: 800; color: var(--gold); display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo span { color: var(--accent); }
+  .logo-img {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 42%;
+    border: 2px solid var(--gold);
+    background: #0a1628;
+  }
+  nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+  nav a:hover { color: var(--gold); }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(rgba(10,22,40,0.82), rgba(10,22,40,0.88)),
+                url('CARWASH%20%20AREA2.jpeg') center/cover;
+    color: white;
+    padding: 60px 20px 70px;
+    text-align: center;
+  }
+  .hero-logo {
+    width: 170px; height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 40%;
+    margin: 0 auto 20px;
+    border: 4px solid var(--gold);
+    box-shadow: 0 0 40px rgba(0,168,232,0.45);
+  }
+  .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+  .hero p { font-size: 1.3rem; max-width: 700px; margin: 0 auto 30px; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 8px;
+    transition: 0.3s;
+  }
+  .btn:hover { background: #0088c2; transform: translateY(-2px); }
+  .btn-gold { background: var(--gold); color: #111; }
+  .btn-gold:hover { background: #e6c200; }
+
+  /* Sections */
+  section { padding: 55px 0; background: #eef3f9; }
+  section:nth-of-type(even) { background: linear-gradient(180deg, #dfe9f5 0%, #eaf1f9 100%); }
+  h2 { text-align: center; font-size: 2.3rem; margin-bottom: 8px; color: var(--primary); position: relative; }
+  h2::after { content: ""; display: block; width: 70px; height: 4px; margin: 10px auto 0; border-radius: 4px; background: linear-gradient(90deg, var(--accent), var(--gold)); }
+  .subtitle { text-align: center; color: #5b6878; margin: 12px auto 30px; max-width: 700px; }
+
+  /* Gallery */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .gallery figure {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    cursor: zoom-in;
+    background: #000;
+  }
+  .gallery img { width: 100%; height: 260px; object-fit: cover; transition: transform 0.4s; }
+  .gallery figure:hover img { transform: scale(1.05); }
+  .gallery figcaption {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 12px 16px;
+    color: white; font-weight: 600;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  }
+  .gallery.boards img { height: 340px; object-fit: contain; background: #0a1628; }
+  #studio .gallery { grid-template-columns: repeat(2, 1fr); }
+  #studio .gallery img { height: 360px; }
+  @media (max-width: 700px) { #studio .gallery { grid-template-columns: 1fr; } #studio .gallery img { height: 240px; } }
+
+  /* Pricing Tables */
+  .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+  .price-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(10,22,40,0.10);
+    transition: 0.3s;
+    display: flex; flex-direction: column;
+  }
+  .price-card:hover { transform: translateY(-8px); }
+  .price-header {
+    background: var(--primary);
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  .price-header h3 { font-size: 1.4rem; }
+  .price-body { padding: 20px 22px 22px; flex: 1; display: flex; flex-direction: column; }
+  .price-body > .addon:last-child, .price-body > .note:last-child { margin-top: auto; }
+  .price-body > .price-row:nth-last-child(2) + .addon, .price-body > .price-row:nth-last-child(2) + .note { margin-top: 16px; }
+  .price-body > .price-row:last-of-type { margin-bottom: 4px; }
+  .price-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+  .price-row:last-child { border-bottom: none; }
+  .price { font-weight: 700; color: var(--accent); font-size: 1.2rem; }
+  .price-header .tagline { font-size: 0.85rem; opacity: 0.8; margin-top: 4px; }
+  .price-card.popular { position: relative; border: 2px solid var(--gold); }
+  .price-card.popular .price-header { padding-top: 36px; }
+  .badge {
+    position: absolute; top: 10px; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 1;
+    background: var(--gold); color: #111;
+    font-size: 0.75rem; font-weight: 700;
+    padding: 4px 10px; border-radius: 20px;
+  }
+  .process { margin-top: 16px; background: linear-gradient(160deg, #f1f6fc, #e3eefa); border-radius: 12px; padding: 14px 18px; }
+  .process h4 { font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; color: var(--primary); margin-bottom: 10px; }
+  .process ol { list-style: none; counter-reset: step; }
+  .process li {
+    counter-increment: step;
+    display: flex; align-items: flex-start; gap: 10px;
+    font-size: 0.9rem; color: #444;
+    padding: 4px 0;
+  }
+  .process li::before {
+    content: counter(step);
+    flex: 0 0 22px; height: 22px;
+    border-radius: 50%;
+    background: var(--accent); color: white;
+    font-size: 0.75rem; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 1px;
+  }
+  .price-card .note { margin-top: 14px; font-size: 0.9rem; color: #555; background: #f1f6fc; border-radius: 8px; padding: 10px 14px; }
+  .price-card .addon {
+    margin-top: 14px; padding: 10px 14px;
+    background: #fff8db; border-left: 4px solid var(--gold);
+    border-radius: 8px; font-size: 0.95rem;
+  }
+  .see-steps { display: inline-block; margin-top: 8px; font-size: 0.85rem; font-weight: 700; color: var(--accent); text-decoration: none; }
+  .see-steps:hover { color: #005f73; }
+  .steps-strip { margin-top: 25px; background: linear-gradient(135deg, #0a1628, #005f73); color: white; border-radius: 16px; padding: 22px 26px; box-shadow: 0 10px 30px rgba(10,22,40,0.15); }
+  .steps-strip h3 { font-size: 1.15rem; margin-bottom: 14px; color: var(--gold); }
+  .steps-strip ol { list-style: none; counter-reset: st; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .steps-strip li { counter-increment: st; background: rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 12px; font-size: 0.88rem; line-height: 1.35; }
+  .steps-strip li::before { content: counter(st); display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); font-weight: 700; font-size: 0.8rem; margin-bottom: 6px; }
+  @media (max-width: 900px) { .steps-strip ol { grid-template-columns: repeat(2, 1fr); } }
+  #bikes .pricing-grid { align-items: stretch; }
+  #bikes .price-header { min-height: 140px; display: flex; flex-direction: column; justify-content: center; }
+  #bikes .price-row { flex: 1; align-items: center; }
+  @media (max-width: 1000px) { #bikes .price-header { min-height: 166px; } }
+  #pricing .pricing-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  #pricing .price-header { min-height: 136px; display: flex; flex-direction: column; justify-content: center; }
+  #pricing .price-row { flex: 1; align-items: center; }
+  @media (max-width: 1000px) { #pricing .pricing-grid { gap: 12px; } #pricing .price-header h3 { font-size: 1rem; } #pricing .price-body { padding: 14px; font-size: 0.85rem; } }
+  @media (max-width: 600px) { #pricing .pricing-grid, #detailing .pricing-grid { grid-template-columns: 1fr; } }
+  #pricing .price-header h3 { font-size: 1.25rem; }
+  .pricing-grid.four { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .pricing-grid.four .price-row { font-size: 0.92rem; }
+  .pricing-grid.four { grid-template-columns: repeat(4, minmax(170px, 1fr)); }
+  @media (max-width: 760px) { .pricing-grid.four { overflow-x: auto; padding: 4px 2px 12px; } }
+  @media (max-width: 1000px) {
+    .pricing-grid.four { gap: 10px; }
+    .pricing-grid.four .price-header h3 { font-size: 0.95rem; }
+    .pricing-grid.four .price-header .tagline { font-size: 0.75rem; }
+    .pricing-grid.four .price-body { padding: 12px 12px 14px; }
+    .pricing-grid.four .price-row { font-size: 0.8rem; }
+    .pricing-grid.four .price { font-size: 1rem; }
+    .pricing-grid.four .addon, .pricing-grid.four .note { font-size: 0.78rem; padding: 8px 10px; }
+  }
+  .pricing-grid.four .price-header { padding: 16px 12px; }
+  .pricing-grid.four .price-card.popular .price-header { padding-top: 38px; }
+  .price-body > .process + .addon { margin-top: 14px; }
+  .pricing-grid.four .price-header h3 { font-size: 1.1rem; }
+  .pricing-grid.four .price-body { padding: 16px 18px 18px; }
+  #detailing .pricing-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  #detailing .price-header { min-height: 100px; display: flex; align-items: center; justify-content: center; padding: 12px 16px; }
+  #detailing .price-body > ul { padding-left: 20px; }
+  #detailing .price-body > ul, #detailing .price-body > .note { margin-top: 12px; }
+  .big-price { text-align: center; font-size: 1.8rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
+  .sub-price { text-align: center; color: #555; }
+  @media (max-width: 1000px) {
+    #detailing .pricing-grid { gap: 12px; }
+    #detailing .price-header { min-height: 76px; }
+    #detailing .price-header h3 { font-size: 1rem; }
+    #detailing .card-img { height: 150px; }
+    #detailing .price-body { padding: 14px; font-size: 0.85rem; }
+    .big-price { font-size: 1.25rem; }
+  }
+  .card-img { width: 100%; height: 230px; object-fit: cover; cursor: zoom-in; }
+
+  /* Hygienic process */
+  #process {
+    background: radial-gradient(circle at 85% 20%, rgba(0,168,232,0.18), transparent 45%),
+                linear-gradient(135deg, #0a1628 0%, #13294b 100%);
+    color: white;
+  }
+  .process-layout { text-align: center; }
+  .process-layout .process-title { text-align: center; }
+  .process-title::after { margin-left: auto; }
+  .process-intro { max-width: 720px; margin-left: auto; margin-right: auto; }
+  .cloth-list { grid-template-columns: repeat(3, 1fr); text-align: left; }
+  .promise-card { border-left-color: var(--gold); background: rgba(255,215,0,0.08); border-color: rgba(255,215,0,0.35); }
+  .promise-card ul { list-style: none; color: var(--gold); font-weight: 600; font-size: 0.92rem; line-height: 1.8; }
+  @media (max-width: 1000px) { .cloth-list .cloth { flex-direction: column; align-items: center; text-align: center; gap: 8px; } .cloth-list .swatch { flex-basis: auto; width: 80px; } .cloth-list .cloth > div { flex: none; } }
+  .trust-row { justify-content: center; }
+  @media (max-width: 600px) { .cloth-list { grid-template-columns: 1fr; } }
+  .eyebrow {
+    display: inline-block;
+    background: rgba(255,215,0,0.15); color: var(--gold);
+    border: 1px solid rgba(255,215,0,0.4);
+    padding: 4px 14px; border-radius: 20px;
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+    margin-bottom: 15px;
+  }
+  .process-title { text-align: left; color: white; margin-bottom: 15px; }
+  .process-title span { color: var(--accent); }
+  .process-intro { color: #cbd5e1; margin-bottom: 25px; font-size: 1.05rem; }
+  .process-intro strong { color: white; }
+  .cloth-list { display: grid; gap: 12px; }
+  .cloth {
+    display: flex; align-items: center; gap: 16px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 5px solid var(--c);
+    border-radius: 12px;
+    padding: 12px 16px;
+    transition: 0.3s;
+  }
+  .cloth:hover { background: rgba(255,255,255,0.12); transform: translateY(-4px); }
+  .cloth > div { flex: 1; }
+  .cloth h4 { font-size: 1.05rem; }
+  .cloth p { color: #94a3b8; font-size: 0.88rem; line-height: 1.4; margin-bottom: 6px; }
+  .swatch {
+    flex: 0 0 90px; width: 90px; height: auto;
+    filter: drop-shadow(0 6px 10px rgba(0,0,0,0.45));
+  }
+  .chip {
+    display: inline-block;
+    font-size: 0.75rem; font-weight: 700;
+    padding: 4px 10px; border-radius: 20px;
+    background: rgba(0,168,232,0.2); color: #7dd3fc;
+    white-space: nowrap;
+  }
+  .chip.dry { background: rgba(255,215,0,0.18); color: var(--gold); }
+  .chip.wet { background: rgba(46,196,182,0.2); color: #5eead4; }
+  .trust-row { display: flex; flex-wrap: wrap; gap: 10px 25px; margin-top: 25px; color: var(--gold); font-weight: 600; font-size: 0.95rem; }
+  @media (max-width: 500px) {
+    .cloth { flex-wrap: wrap; }
+  }
+
+  /* Size guide */
+  .size-guide { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 25px; }
+  @media (max-width: 600px) { .size-guide { grid-template-columns: 1fr; } }
+  .size-box { background: white; border-radius: 12px; padding: 16px 18px; font-size: 0.9rem; color: #444; border-top: 4px solid var(--accent); box-shadow: 0 6px 18px rgba(10,22,40,0.06); }
+  .size-box h4 { color: var(--primary); font-size: 0.95rem; margin-bottom: 6px; letter-spacing: 0.5px; }
+  .size-box:nth-child(2) { border-top-color: #005f73; }
+  .size-box:nth-child(3) { border-top-color: #9b2226; }
+
+  /* Services list */
+  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  @media (max-width: 1000px) { .service-item { font-size: 0.85rem; padding: 12px 12px; } }
+  @media (max-width: 600px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+  .service-item {
+    background: white;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 4px 12px rgba(10,22,40,0.06);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .service-item::before { content: "✓"; color: var(--accent); font-weight: bold; font-size: 1.2rem; }
+
+  /* Packages */
+  .package { background: white; border-radius: 16px; padding: 24px 28px; box-shadow: 0 8px 25px rgba(10,22,40,0.08); border-top: 5px solid var(--accent); }
+  .package:nth-child(2) { border-top-color: var(--gold); }
+  .package h3 { color: var(--accent); margin-bottom: 15px; }
+  .package ul { padding-left: 20px; }
+  .package li { margin-bottom: 8px; }
+
+  /* Offer banner */
+  .offer-banner {
+    background: linear-gradient(90deg, #e63946, #c1121f);
+    color: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 14px;
+    margin: 20px 0 25px;
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+  .banner-img { border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); cursor: zoom-in; width: 100%; }
+  .ceramic-layout { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; align-items: center; }
+  .ceramic-prices { display: grid; gap: 10px; }
+  .ceramic-row > div { text-align: right; }
+  .ceramic-row { display: flex; align-items: center; justify-content: space-between; background: white; border-radius: 14px; padding: 8px 20px; box-shadow: 0 8px 22px rgba(10,22,40,0.08); border-left: 5px solid var(--red); }
+  .ceramic-row h3 { font-size: 1.05rem; color: var(--primary); }
+  .ceramic-row .old { text-decoration: line-through; color: #999; font-size: 0.9rem; text-align: right; }
+  .ceramic-row .price { font-size: 1.5rem; line-height: 1.2; }
+  .benefits { background: white; padding: 14px 18px; border-radius: 14px; box-shadow: 0 8px 22px rgba(10,22,40,0.06); }
+  .benefits h3 { font-size: 1rem; color: var(--primary); margin-bottom: 6px; }
+  .benefits ul { columns: 2; column-gap: 18px; padding-left: 16px; font-size: 0.85rem; }
+  .benefits li { margin-bottom: 3px; break-inside: avoid; }
+  .cer-note { color: #e63946; font-size: 0.8rem; margin-top: 6px; }
+  @media (max-width: 900px) { .ceramic-layout { grid-template-columns: 1fr; } .benefits ul { columns: 1; } }
+
+  /* Contact */
+  .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  h2 + .contact-grid, h2 + .pricing-grid { margin-top: 30px; }
+  @media (max-width: 1000px) { .contact-grid { gap: 12px; } .contact-card { padding: 18px 12px; font-size: 0.88rem; } }
+  @media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-card { background: white; padding: 24px; border-radius: 16px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.08); }
+  .contact-card h3 { margin-bottom: 15px; color: var(--primary); }
+
+  /* Floating WhatsApp */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    z-index: 999;
+    text-decoration: none;
+  }
+
+  footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  footer .logo { justify-content: center; }
+  footer .logo-img { width: 80px; height: 80px; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.92);
+    display: none;
+    align-items: center; justify-content: center;
+    z-index: 2000;
+    cursor: zoom-out;
+    padding: 20px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 95vw; max-height: 90vh; border-radius: 8px; }
+  .lightbox-close { position: absolute; top: 15px; right: 25px; color: white; font-size: 2.5rem; line-height: 1; }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .hero-logo { width: 140px; height: 140px; }
+    nav { width: 100%; text-align: center; }
+    nav a { margin: 0 8px; display: inline-block; }
+    .header-inner { justify-content: center; }
+  }
+
+  /* ===== Gradient card backgrounds ===== */
+  .price-card { background: linear-gradient(180deg, #ffffff 0%, #eaf3fe 100%); }
+  .pricing-grid > .price-card:nth-child(1) { background: linear-gradient(180deg, #ffffff 0%, #e4ecf8 100%); }
+  .pricing-grid > .price-card:nth-child(2) { background: linear-gradient(180deg, #ffffff 0%, #dff3f5 100%); }
+  .pricing-grid > .price-card:nth-child(3) { background: linear-gradient(180deg, #ffffff 0%, #fbe7e7 100%); }
+  .pricing-grid > .price-card:nth-child(4) { background: linear-gradient(180deg, #ffffff 0%, #e3e9f6 100%); }
+  #detailing .pricing-grid > .price-card:nth-child(1) { background: linear-gradient(180deg, #ffffff 0%, #fbe7e7 100%); }
+  #detailing .pricing-grid > .price-card:nth-child(3) { background: linear-gradient(180deg, #ffffff 0%, #e4ecf8 100%); }
+  .price-row { border-bottom-color: rgba(10,22,40,0.08); }
+  .process { background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.55)); border: 1px solid rgba(10,22,40,0.06); }
+
+  /* sheen on coloured headers */
+  .price-header { position: relative; overflow: hidden; }
+  .price-header::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(135deg, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 45%, rgba(0,0,0,0.22) 100%);
+  }
+  .price-header > * { position: relative; z-index: 1; }
+
+  /* size guide */
+  .size-box { background: linear-gradient(135deg, #ffffff 0%, #e6f4fd 100%); }
+  .size-box:nth-child(2) { background: linear-gradient(135deg, #ffffff 0%, #dff2f3 100%); }
+  .size-box:nth-child(3) { background: linear-gradient(135deg, #ffffff 0%, #fbe8e8 100%); }
+
+  /* services */
+  .service-item { background: linear-gradient(135deg, #ffffff 0%, #e3f2fd 100%); transition: 0.3s; }
+  .service-item:hover { background: linear-gradient(135deg, #00a8e8 0%, #005f73 100%); color: white; transform: translateY(-3px); }
+  .service-item:hover::before { color: var(--gold); }
+
+  /* ceramic */
+  .ceramic-row { background: linear-gradient(90deg, #ffffff 0%, #ffecec 100%); }
+  .benefits { background: linear-gradient(135deg, #ffffff 0%, #eef5ff 100%); }
+
+  /* packages */
+  .package { background: linear-gradient(160deg, #ffffff 0%, #dcefff 100%); }
+  .package:nth-child(2) { background: linear-gradient(160deg, #ffffff 0%, #fff3cc 100%); }
+
+  /* contact */
+  .contact-card { background: linear-gradient(160deg, #ffffff 0%, #fde8ec 100%); border-top: 5px solid #e63946; }
+  .contact-card:nth-child(2) { background: linear-gradient(160deg, #ffffff 0%, #ddf7e6 100%); border-top-color: #25d366; }
+  .contact-card:nth-child(3) { background: linear-gradient(160deg, #ffffff 0%, #fff4d1 100%); border-top-color: var(--gold); }
+
+  /* ===================== DARK MODE ===================== */
+ html.dark body { background: #070d1a; color: #e2e8f0; }
+ html.dark section:not(.hero) { background: #070d1a; }
+ html.dark section:not(.hero):nth-of-type(even) { background: linear-gradient(180deg, #0b1528 0%, #0a1222 100%); }
+ html.dark h2 { color: #ffffff; }
+ html.dark .subtitle { color: #94a3b8; }
+ html.dark header { background: rgba(7,13,26,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,0.06); }
+
+  /* cards */
+ html.dark .price-card, html.dark .pricing-grid > .price-card:nth-child(n) {
+    background: linear-gradient(180deg, #16233d 0%, #0f1a2f 100%);
+    border: 1px solid rgba(255,255,255,0.07);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    color: #e2e8f0;
+  }
+ html.dark .pricing-grid > .price-card:nth-child(2) { background: linear-gradient(180deg, #123540 0%, #0c1f2a 100%); }
+ html.dark .pricing-grid > .price-card:nth-child(3) { background: linear-gradient(180deg, #3a1a20 0%, #1a1220 100%); }
+ html.dark .pricing-grid > .price-card:nth-child(4) { background: linear-gradient(180deg, #1b2a4a 0%, #101a30 100%); }
+ html.dark #detailing .pricing-grid > .price-card:nth-child(1) { background: linear-gradient(180deg, #3a1a20 0%, #1a1220 100%); }
+ html.dark #detailing .pricing-grid > .price-card:nth-child(3) { background: linear-gradient(180deg, #16233d 0%, #0f1a2f 100%); }
+ html.dark .price-card.popular { border: 2px solid var(--gold); box-shadow: 0 0 0 1px rgba(255,215,0,0.2), 0 12px 34px rgba(255,215,0,0.12); }
+ html.dark .price-header { background: linear-gradient(135deg, #1e40af, #1e3a8a); }
+ html.dark .price-row { border-bottom-color: rgba(255,255,255,0.08); color: #cbd5e1; }
+ html.dark .price { color: #38bdf8; }
+ html.dark .process { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
+ html.dark .process h4 { color: #ffffff; }
+ html.dark .process li { color: #cbd5e1; }
+ html.dark .price-card .note { background: rgba(255,255,255,0.06); color: #cbd5e1; }
+ html.dark .price-card .addon { background: rgba(255,215,0,0.10); color: #fde68a; }
+ html.dark .price-card .addon strong { color: var(--gold); }
+ html.dark .big-price { color: #38bdf8; }
+ html.dark .sub-price { color: #94a3b8; }
+ html.dark .price-card ul { color: #cbd5e1; }
+ html.dark .see-steps { color: #38bdf8; }
+
+  /* size guide */
+ html.dark .size-box, html.dark .size-box:nth-child(n) { background: linear-gradient(135deg, #14213a 0%, #0f1a2e 100%); color: #a8b4c6; box-shadow: 0 8px 22px rgba(0,0,0,0.35); }
+ html.dark .size-box h4 { color: #ffffff; }
+
+  /* services */
+ html.dark .service-item { background: linear-gradient(135deg, #14213a 0%, #0f2236 100%); color: #e2e8f0; box-shadow: 0 6px 16px rgba(0,0,0,0.35); }
+
+  /* ceramic */
+ html.dark .ceramic-row { background: linear-gradient(90deg, #1a2540 0%, #2e1620 100%); box-shadow: 0 8px 22px rgba(0,0,0,0.4); }
+ html.dark .ceramic-row h3 { color: #ffffff; }
+ html.dark .ceramic-row .old { color: #8392a8; }
+ html.dark .benefits { background: linear-gradient(135deg, #14213a 0%, #0f1a2e 100%); color: #cbd5e1; }
+ html.dark .benefits h3 { color: #ffffff; }
+ html.dark .cer-note { color: #fca5a5; }
+ html.dark .banner-img { box-shadow: 0 12px 34px rgba(0,0,0,0.5); }
+
+  /* hygienic section – slightly distinct */
+ html.dark #process { background: radial-gradient(circle at 85% 20%, rgba(0,168,232,0.22), transparent 45%), linear-gradient(135deg, #0d1f3c 0%, #0a1830 100%); border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+  /* packages */
+ html.dark .package { background: linear-gradient(160deg, #13243f 0%, #0d1a30 100%); color: #cbd5e1; box-shadow: 0 10px 26px rgba(0,0,0,0.4); }
+ html.dark .package:nth-child(2) { background: linear-gradient(160deg, #2e2814 0%, #17150f 100%); }
+ html.dark .package h3 { color: #38bdf8; }
+ html.dark .package:nth-child(2) h3 { color: var(--gold); }
+
+  /* gallery */
+ html.dark .gallery figure { box-shadow: 0 12px 30px rgba(0,0,0,0.5); }
+
+  /* contact */
+ html.dark .contact-card { background: linear-gradient(160deg, #2b1620 0%, #141022 100%); color: #cbd5e1; box-shadow: 0 10px 26px rgba(0,0,0,0.4); }
+ html.dark .contact-card:nth-child(2) { background: linear-gradient(160deg, #102a22 0%, #0c1820 100%); }
+ html.dark .contact-card:nth-child(3) { background: linear-gradient(160deg, #2c2512 0%, #15140f 100%); }
+ html.dark .contact-card h3 { color: #ffffff; }
+ html.dark .contact-card strong { color: #ffffff; }
+
+ html.dark footer { background: #040811; border-top: 1px solid rgba(255,255,255,0.06); }
+
+  /* Theme toggle */
+  .theme-toggle {
+    margin-left: 20px; width: 44px; height: 44px; border-radius: 50%;
+    border: 2px solid rgba(255,215,0,0.6); background: rgba(255,255,255,0.08);
+    font-size: 1.25rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    transition: 0.3s; vertical-align: middle;
+  }
+  .theme-toggle:hover { background: rgba(255,215,0,0.2); transform: rotate(20deg); }
+  @media (max-width: 768px) { .theme-toggle { margin-left: 8px; width: 38px; height: 38px; font-size: 1.05rem; } }
+
+  /* ===================== HEADER ACTIONS ===================== */
+  .header-inner { flex-wrap: nowrap; }
+  nav { margin-left: auto; }
+  .header-actions { display: flex; align-items: center; gap: 10px; }
+  .menu-toggle {
+    display: none; width: 42px; height: 42px; border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.08);
+    color: white; font-size: 1.4rem; cursor: pointer; line-height: 1;
+  }
+  .swipe-hint { display: none; }
+  html { scroll-padding-top: 80px; }
+
+  /* ===================== TABLET (≤ 900px) ===================== */
+  @media (max-width: 900px) {
+    nav { width: auto; text-align: right; }
+    .header-inner { justify-content: space-between; }
+    nav a { margin-left: 12px; font-size: 0.9rem; }
+    .logo { font-size: 1.4rem; }
+  }
+
+  /* ===================== MOBILE (≤ 640px) ===================== */
+  @media (max-width: 640px) {
+    html, body { overflow-x: hidden; }
+    .container { padding: 0 14px; }
+
+    /* header + hamburger */
+    header { padding: 8px 0; }
+    .header-inner { justify-content: space-between; gap: 8px; position: relative; }
+    .logo { font-size: 1.15rem; gap: 8px; }
+    .logo-img { width: 40px; height: 40px; }
+    .theme-toggle { margin-left: 0; width: 38px; height: 38px; font-size: 1rem; }
+    .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+    nav {
+      display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+      background: #0a1628; border-radius: 0 0 14px 14px; padding: 8px 0;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.45); text-align: left; width: auto; margin: 0;
+    }
+    header.menu-open nav { display: block; }
+    nav a { display: block; margin: 0; padding: 12px 22px; font-size: 1rem; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    nav a:last-child { border-bottom: none; }
+
+    /* hero */
+    .hero { padding: 36px 16px 44px; }
+    .hero-logo { width: 116px; height: 116px; margin-bottom: 14px; }
+    .hero h1 { font-size: 1.65rem; line-height: 1.25; }
+    .hero p { font-size: 0.98rem; margin-bottom: 20px; }
+    .hero .btn { display: block; max-width: 280px; margin: 10px auto; padding: 13px 20px; }
+
+    /* sections & headings */
+    section { padding: 38px 0; }
+    h2 { font-size: 1.6rem; }
+    .subtitle { font-size: 0.92rem; margin-bottom: 22px; }
+
+    /* all card grids → one column */
+    #pricing .pricing-grid, #detailing .pricing-grid, .pricing-grid, .contact-grid, .size-guide, .cloth-list, #studio .gallery {
+      grid-template-columns: minmax(0, 1fr) !important;
+    }
+    #pricing .price-header, #detailing .price-header, #bikes .price-header { min-height: 0; padding: 16px; }
+    #pricing .price-card.popular .price-header, #bikes .price-card.popular .price-header { padding-top: 42px; }
+    #pricing .price-row, #bikes .price-row { flex: none; }
+    #pricing .price-header h3, #detailing .price-header h3 { font-size: 1.15rem; }
+    #pricing .price-body, #detailing .price-body { padding: 16px; font-size: 0.95rem; }
+    .price-card:hover { transform: none; }
+
+    /* 10-step strip */
+    .steps-strip { padding: 18px 14px; }
+    .steps-strip ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .steps-strip li { font-size: 0.8rem; padding: 8px 10px; }
+
+    /* two wheeler: swipeable single row */
+    .swipe-hint { display: block; text-align: center; font-size: 0.8rem; color: var(--accent); margin: -10px 0 12px; font-weight: 600; }
+    .pricing-grid.four {
+      grid-template-columns: none !important;
+      grid-auto-flow: column; grid-auto-columns: 78%;
+      overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px;
+      padding: 4px 2px 14px; -webkit-overflow-scrolling: touch;
+    }
+    .pricing-grid.four > .price-card { scroll-snap-align: start; }
+    .pricing-grid.four .price-header h3 { font-size: 1.05rem; }
+    .pricing-grid.four .price-row { font-size: 0.92rem; }
+    .pricing-grid.four .price { font-size: 1.1rem; }
+
+    /* services */
+    .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .service-item { font-size: 0.82rem; padding: 10px; gap: 8px; }
+
+    /* ceramic */
+    .offer-banner { font-size: 1rem; padding: 12px; }
+    .ceramic-layout { grid-template-columns: minmax(0, 1fr); }
+    .benefits ul { columns: 1; }
+    .ceramic-row .price { font-size: 1.3rem; }
+
+    /* detailing */
+    #detailing .card-img { height: 190px; }
+    .big-price { font-size: 1.5rem; }
+
+    /* hygienic process */
+    .process-intro { font-size: 0.95rem; }
+    .cloth-list .cloth { flex-direction: row; text-align: left; align-items: center; }
+    .cloth-list .swatch { width: 70px; flex: 0 0 70px; }
+    .cloth-list .cloth > div { flex: 1; }
+
+    /* packages, studio, contact */
+    .package { padding: 20px; }
+    #studio .gallery img { height: 220px; }
+    .contact-card { padding: 20px; font-size: 0.95rem; }
+
+    /* footer + floating button */
+    footer { padding: 24px 14px 80px; font-size: 0.9rem; }
+    footer .logo-img { width: 56px; height: 56px; }
+    .whatsapp-float { width: 52px; height: 52px; font-size: 26px; bottom: 16px; right: 16px; }
+  }
+
+  /* Map */
+  .map-wrap { margin-top: 22px; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(10,22,40,0.15); background: white; }
+  .map-wrap iframe { display: block; width: 100%; height: 360px; border: 0; }
+  .map-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 12px 18px; background: linear-gradient(90deg, #0a1628, #005f73); color: white; font-weight: 600; }
+  .map-bar .btn { margin: 0; padding: 10px 22px; background: var(--gold); color: #111; }
+  .map-bar .btn:hover { background: #e6c200; }
+  html.dark .map-wrap { box-shadow: 0 12px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.08); }
+  @media (max-width: 640px) {
+    .map-wrap iframe { height: 260px; }
+    .map-bar { justify-content: center; text-align: center; font-size: 0.88rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <img src="LOGO.jpeg" alt="DGM Automotive logo" class="logo-img">
+      <div>DGM <span>Automotive</span></div>
+    </a>
+    <nav>
+      <a href="#pricing">Pricing</a>
+      <a href="#bikes">Bikes</a>
+      <a href="#services">Services</a>
+      <a href="#ceramic">Ceramic</a>
+      <a href="#studio">Our Studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light/dark mode" title="Switch light/dark mode">☀️</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <img src="LOGO.jpeg" alt="DGM Automotive" class="hero-logo">
+    <h1>Premium Foam Car Wash &amp; Detailing</h1>
+    <p>Professional car &amp; bike care in Guduvancheri, Chennai.<br>
+    Body Wash • Full Wash • Wax • Ceramic Coating • Headlight Restoration</p>
+    <a href="https://wa.me/917339264414" class="btn">WhatsApp Us Now</a>
+    <a href="tel:+917339264414" class="btn btn-gold">Call 73392 64414</a>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <div class="container">
+    <h2>Foam Car Wash Pricing</h2>
+    <p class="subtitle">Transparent pricing based on vehicle size</p>
+
+    <div class="pricing-grid">
+      <!-- Body Wash -->
+      <div class="price-card">
+        <div class="price-header"><h3>CAR BODY WASH</h3><p class="tagline">Quick exterior refresh</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Small</span><span class="price">₹300</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹350</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹400</span></div>
+          <div class="process">
+            <h4>Process</h4>
+            <ol>
+              <li>Underchassis wash</li>
+              <li>Exterior foam wash</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Wash -->
+      <div class="price-card popular">
+        <span class="badge">★ Most Popular</span>
+        <div class="price-header" style="background:#005f73;"><h3>CAR FULL WASH</h3><p class="tagline">Complete inside &amp; out cleaning</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Small</span><span class="price">₹550</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹650</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹750</span></div>
+          <div class="process">
+            <h4>Process</h4>
+            <ol>
+              <li>Underchassis &amp; exterior foam wash</li>
+              <li>Engine room, interior &amp; glass cleaning</li>
+            </ol>
+            <a href="#fullwash-steps" class="see-steps">See all 10 steps ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Wash + Wax -->
+      <div class="price-card">
+        <div class="price-header" style="background:#9b2226;"><h3>CAR FULL WASH + WAX POLISH</h3><p class="tagline">Additional shine for your vehicle</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Small</span><span class="price">₹850</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹950</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹1050</span></div>
+          <div class="process">
+            <h4>Process</h4>
+            <ol>
+              <li>All the above Full Wash steps</li>
+              <li>3M Wax coating on exterior body</li>
+            </ol>
+          </div>
+          <p class="addon">✨ Machine Wax: <strong>+ ₹200</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="steps-strip" id="fullwash-steps">
+      <h3>Car Full Wash — 10-Step Process</h3>
+      <ol>
+        <li>Underchassis wash</li>
+        <li>Exterior foam wash</li>
+        <li>Engine room cleaning &amp; polish</li>
+        <li>Interior air blow &amp; vacuuming</li>
+        <li>Floor mats cleaning</li>
+        <li>Seat cleaning with wet cloth</li>
+        <li>Dashboard &amp; door pad cleaning &amp; polishing</li>
+        <li>All glass cleaning</li>
+        <li>Exterior black trim polish</li>
+        <li>All tyre polish (+ air pressure check if needed)</li>
+      </ol>
+    </div>
+
+    <div class="size-guide">
+      <div class="size-box"><h4>🚗 SMALL CARS</h4>Alto, WagonR, Celerio, Ignis, Swift, Nano, Tiago, Eon, i10, Brio, Etios Liva, Micra, Kwid etc.</div>
+      <div class="size-box"><h4>🚙 MEDIUM CARS</h4>Dzire, Baleno, Brezza, S-Cross, i20, Creta, Nexon, Tigor, Etios, Jazz, City, Elevate, Sonet, Venue, Seltos, C3, Sierra, Duster, Grand Vitara, Magnite etc.</div>
+      <div class="size-box"><h4>🚐 LARGE CARS</h4>Triber, Ertiga, Innova, Carens, Alcazar, Qualis, Bolero, Xylo, Marazzo, Thar, XUV700, Safari, Harrier, Hector, Hycross, Fortuner, Compass, Audi A6/A4 etc.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Two Wheelers -->
+<section id="bikes">
+  <div class="container">
+    <h2>Two Wheeler Pricing</h2>
+    <p class="subtitle">Foam wash, wax, polish &amp; ceramic coating for scooters and bikes</p>
+    <p class="swipe-hint">← Swipe to see all 4 →</p>
+
+    <div class="pricing-grid four">
+      <!-- Bike Foam Wash -->
+      <div class="price-card">
+        <div class="price-header"><h3>TWO WHEELER FOAM WASH</h3><p class="tagline">Quick shine for your ride</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Scooter / Small</span><span class="price">₹150</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹200</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹250</span></div>
+          <p class="addon">Chain cleaning: <strong>extra</strong></p>
+        </div>
+      </div>
+
+      <!-- Bike Foam Wash + Wax -->
+      <div class="price-card popular">
+        <span class="badge">★ Most Popular</span>
+        <div class="price-header" style="background:#005f73;"><h3>TWO WHEELER FOAM WASH + 3M WAX</h3><p class="tagline">Wash with wax polish</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Scooter / Small</span><span class="price">₹200</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹250</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹300</span></div>
+          <p class="note">✨ 3M wax polish for extra shine &amp; protection</p>
+        </div>
+      </div>
+
+      <!-- Bike Rubbing & Polish -->
+      <div class="price-card">
+        <div class="price-header" style="background:#9b2226;"><h3>TWO WHEELER RUBBING &amp; POLISH</h3><p class="tagline">Restore paint gloss</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Scooter / Small</span><span class="price">₹1,000</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹1,000</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹1,200</span></div>
+          <p class="addon">Chrome polish (Medium &amp; Large): <strong>extra</strong></p>
+        </div>
+      </div>
+
+      <!-- Bike Ceramic Coating -->
+      <div class="price-card">
+        <div class="price-header" style="background:#1d3557;"><h3>TWO WHEELER CERAMIC COATING</h3><p class="tagline">Long-lasting protection</p></div>
+        <div class="price-body">
+          <div class="price-row"><span>Scooter / Small</span><span class="price">₹4,000</span></div>
+          <div class="price-row"><span>Medium</span><span class="price">₹4,000</span></div>
+          <div class="price-row"><span>Large</span><span class="price">₹4,000</span></div>
+          <p class="note">🛡️ Durable up to 2 years</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="size-guide">
+      <div class="size-box"><h4>🛵 SCOOTER / SMALL BIKES</h4>Activa, Ray, Burgman, Aerox, Aprilia SR, Splendor, Platina, Star City etc.</div>
+      <div class="size-box"><h4>🏍️ MEDIUM BIKES</h4>Pulsar, NS200, RS200, R15, Duke, Royal Enfield Classic 350, Hunter 350, Meteor, FZ, open chain bikes etc.</div>
+      <div class="size-box"><h4>🏍️ LARGE BIKES</h4>Himalayan, Triumph Tiger, all super bikes etc.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Additional Services -->
+<section id="services">
+  <div class="container">
+    <h2>Additional Services</h2>
+    <p class="subtitle">Call for exact rates</p>
+    <div class="services-grid">
+      <div class="service-item">Air-freshener treatment</div>
+      <div class="service-item">Auto detailing</div>
+      <div class="service-item">Vehicle interior vacuuming</div>
+      <div class="service-item">Car polishing</div>
+      <div class="service-item">Car waxing</div>
+      <div class="service-item">Car window cleaning</div>
+      <div class="service-item">Clay bar treatment</div>
+      <div class="service-item">Interior cleaning</div>
+      <div class="service-item">Leather &amp; suede cleaning</div>
+      <div class="service-item">Pressure car washing</div>
+      <div class="service-item">Rim &amp; wheel cleaning</div>
+      <div class="service-item">Scratch removal</div>
+      <div class="service-item">Tyre gloss</div>
+      <div class="service-item">Undercarriage washing</div>
+      <div class="service-item">Vehicle upholstery cleaning</div>
+      <div class="service-item">Self-service car washing</div>
+    </div>
+  </div>
+</section>
+
+<!-- Ceramic Coating -->
+<section id="ceramic">
+  <div class="container">
+    <h2>Ceramic Coating</h2>
+    <div class="offer-banner">
+      🔥 LIMITED PERIOD OFFER – 50% OFF 🔥
+    </div>
+
+    <div class="ceramic-layout">
+      <img src="CERAMIC.jpeg" alt="Ceramic coating 50% off offer board" class="banner-img" loading="lazy">
+      <div class="ceramic-prices">
+        <div class="ceramic-row"><h3>CAR – SMALL</h3><div><div class="old">₹18,000</div><div class="price">₹8,999</div></div></div>
+        <div class="ceramic-row"><h3>CAR – MEDIUM</h3><div><div class="old">₹19,000</div><div class="price">₹9,499</div></div></div>
+        <div class="ceramic-row"><h3>CAR – LARGE</h3><div><div class="old">₹20,000</div><div class="price">₹9,999</div></div></div>
+        <div class="benefits">
+          <h3>Benefits of Ceramic Coating</h3>
+          <ul>
+            <li>2-step detailing removes minor scratches</li>
+            <li>Improves gloss level</li>
+            <li>Hydrophobic effect</li>
+            <li>Protects from sunlight fading</li>
+            <li>Protects from paint etching (bird droppings)</li>
+            <li>Durable up to 2 years</li>
+            <li>Deep gloss finish</li>
+            <li>Resists dirt, chemicals &amp; UV rays</li>
+          </ul>
+          <p class="cer-note"><strong>Note:</strong> Price may vary if vehicle needs additional process before coating.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Rubbing & Polishing + Headlight + Interior -->
+<section id="detailing">
+  <div class="container">
+    <h2>Detailing Specials</h2>
+    <p class="subtitle">See the before &amp; after results — tap any image to enlarge</p>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <img src="RUBBING%20AND%20POLISHING.jpeg" alt="Rubbing and polishing before and after" class="card-img" loading="lazy">
+        <div class="price-header" style="background:#9b2226;"><h3>CAR RUBBING &amp; POLISHING</h3></div>
+        <div class="price-body">
+          <div class="big-price">
+            Starts @ ₹3,000/-
+          </div>
+          <ul style="padding-left:20px;">
+            <li>Removes minor scratches &amp; swirl marks</li>
+            <li>Removes tar marks and deep stains</li>
+            <li>Improves visual appeal &amp; paint gloss</li>
+            <li>Increases resale value of your car</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="price-card">
+        <img src="HEADLIGHT%20RESTORATION.jpeg" alt="Headlight restoration before and after" class="card-img" loading="lazy">
+        <div class="price-header" style="background:#005f73;"><h3>CAR HEADLIGHT RESTORATION</h3></div>
+        <div class="price-body">
+          <div class="big-price">
+            ₹600/- Only
+          </div>
+          <p class="sub-price">(Front Both Headlights)</p>
+          <p class="note" style="text-align:center; font-weight:600;">
+            💡 Improves headlight visibility while driving at night
+          </p>
+        </div>
+      </div>
+
+      <div class="price-card">
+        <img src="INTERIOR%20FOAM%20CLEANING.jpeg" alt="Interior foam cleaning results" class="card-img" loading="lazy">
+        <div class="price-header"><h3>CAR INTERIOR FOAM CLEANING</h3></div>
+        <div class="price-body">
+          <div class="big-price">
+            Starts @ ₹2,500/-
+          </div>
+          <ul style="padding-left:20px;">
+            <li>A/C vent foam cleaning</li>
+            <li>All door pads</li>
+            <li>Interior roof cleaning</li>
+            <li>Seats deep cleaned</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hygiene / Cloth process -->
+<section id="process">
+  <div class="container">
+    <div class="process-layout">
+      <div>
+        <span class="eyebrow">Our Promise</span>
+        <h2 class="process-title">Hygienic, <span>Scratch-Free</span> Process</h2>
+        <p class="process-intro">Every surface gets its own <strong>colour-coded microfiber cloth</strong>, so the cloth used on your engine room or wheels never touches your paint or glass.</p>
+
+        <div class="cloth-list">
+          <div class="cloth" style="--c:#e8a87c;">
+            <img class="swatch" src="cloths/wax.png" alt="Wax Cloth">
+            <div><h4>Wax Cloth</h4><p>Wax buffing only</p><span class="chip dry">Dry only</span></div>
+          </div>
+          <div class="cloth" style="--c:#2ec4b6;">
+            <img class="swatch" src="cloths/glass.png" alt="Glass Cloth">
+            <div><h4>Glass Cloth</h4><p>Windows &amp; mirrors only</p><span class="chip">1 Dry · 1 Wet</span></div>
+          </div>
+          <div class="cloth" style="--c:#1e90ff;">
+            <img class="swatch" src="cloths/body.png" alt="Body Cloth">
+            <div><h4>Body Cloth</h4><p>Car &amp; bike body</p><span class="chip">1 Dry · 1 Wet</span></div>
+          </div>
+          <div class="cloth" style="--c:#8a8d7f;">
+            <img class="swatch" src="cloths/heavy.png" alt="Heavy-Duty Cloth">
+            <div><h4>Heavy-Duty Cloth</h4><p>Engine room, door inner, alloys, floor, bike wheels, cutting oil</p><span class="chip wet">Wet only</span></div>
+          </div>
+          <div class="cloth" style="--c:#a29bfe;">
+            <img class="swatch" src="cloths/soft.png" alt="Soft Cloth">
+            <div><h4>Soft Cloth</h4><p>Seats &amp; dashboard only</p><span class="chip wet">Wet only</span></div>
+          </div>
+          <div class="cloth promise-card">
+            <div><h4>Our Promise</h4>
+              <ul>
+                <li>✓ No cross-contamination</li>
+                <li>✓ No swirl marks</li>
+                <li>✓ Right cloth, every surface</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Seasonal Packages -->
+<section id="packages">
+  <div class="container">
+    <h2>Seasonal Packages</h2>
+    <div class="pricing-grid">
+      <div class="package">
+        <h3>❄️ Winter Package</h3>
+        <ul>
+          <li>Undercarriage Flushing – removes salt &amp; corrosive materials</li>
+          <li>Winter Wax – protective coating against harsh conditions</li>
+        </ul>
+      </div>
+      <div class="package">
+        <h3>☀️ Summer Package</h3>
+        <ul>
+          <li>Bug &amp; Insect Removal</li>
+          <li>UV Protectant for interior</li>
+          <li>Air Conditioning Cleaning &amp; Sanitization</li>
+          <li>Summer Wax for paint protection</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Studio -->
+<section id="studio">
+  <div class="container">
+    <h2>Our Studio</h2>
+    <p class="subtitle">Hydraulic lift for complete underchassis washing, covered wash bays and a spacious work area</p>
+    <div class="gallery">
+      <figure><img src="CARWASH.jpeg" alt="Underchassis wash on hydraulic lift" loading="lazy"><figcaption>Underchassis wash on hydraulic lift</figcaption></figure>
+      <figure><img src="CARWASH%20%20AREA2.jpeg" alt="Covered wash bay" loading="lazy"><figcaption>Covered wash bay</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2>Visit Us / Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>📍 Address</h3>
+        <p>25/1H4, Nellikuppam Main Road,<br>
+        Asthinapuram, Guduvancheri,<br>
+        Chennai, Tamil Nadu 603108</p>
+      </div>
+      <div class="contact-card">
+        <h3>📞 Phone</h3>
+        <p style="font-size:1.4rem; font-weight:700;">
+          <a href="tel:+917339264414" style="color:var(--accent); text-decoration:none;">73392 64414</a>
+        </p>
+        <p style="margin-top:15px;">
+          <a href="https://wa.me/917339264414" class="btn" style="padding:10px 24px;">WhatsApp</a>
+        </p>
+      </div>
+      <div class="contact-card">
+        <h3>🕒 Timings</h3>
+        <p><strong>Monday – Saturday</strong><br>9:00 AM – 7:00 PM</p>
+        <p style="margin-top:10px;"><strong>Sunday</strong><br>9:00 AM – 5:00 PM</p>
+        <p style="margin-top:15px;">Daily capacity: Max 10 cars</p>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps?q=25%2F1H4%2C+Nellikuppam+Main+Road%2C+Asthinapuram%2C+Guduvancheri%2C+Chennai%2C+Tamil+Nadu&amp;output=embed"
+        title="DGM Automotive location on Google Maps"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="map-bar">
+        <span>📍 Nellikuppam Main Road, Asthinapuram, Guduvancheri</span>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=25%2F1H4%2C+Nellikuppam+Main+Road%2C+Asthinapuram%2C+Guduvancheri%2C+Chennai%2C+Tamil+Nadu">🧭 Get Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="logo" style="margin-bottom:15px;">
+      <img src="LOGO.jpeg" alt="DGM Automotive logo" class="logo-img">
+      <div>DGM <span>Automotive</span></div>
+    </div>
+    <p>Premium Foam Car Wash &amp; Detailing Services | Guduvancheri, Chennai</p>
+    <p style="margin-top:10px; opacity:0.8;">© 2026 DGM Automotive. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/917339264414" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+  💬
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img src="" alt="">
+</div>
+
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('.gallery img, .card-img, .banner-img').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+  // Mobile menu
+  const hdr = document.querySelector('header');
+  const menuBtn = document.getElementById('menuToggle');
+  menuBtn.addEventListener('click', () => {
+    const open = hdr.classList.toggle('menu-open');
+    menuBtn.textContent = open ? '✕' : '☰';
+    menuBtn.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => {
+    hdr.classList.remove('menu-open'); menuBtn.textContent = '☰'; menuBtn.setAttribute('aria-expanded', false);
+  }));
+
+  // Light / dark mode toggle
+  const themeBtn = document.getElementById('themeToggle');
+  function syncThemeIcon() {
+    const dark = document.documentElement.classList.contains('dark');
+    themeBtn.textContent = dark ? '☀️' : '🌙';
+    themeBtn.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  }
+  themeBtn.addEventListener('click', () => {
+    const dark = document.documentElement.classList.toggle('dark');
+    localStorage.setItem('dgm-theme', dark ? 'dark' : 'light');
+    syncThemeIcon();
+  });
+  syncThemeIcon();
+</script>
+
+</body>
+</html>
